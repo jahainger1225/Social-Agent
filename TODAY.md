@@ -1,4 +1,4 @@
-# Amazon US deals (2026-12-18)
+# Amazon US deals (2026-12-19)
 
 Free public search. Only product pages with a verified discount of 30% or more are included. Prices may change; check Amazon before sharing.
 
